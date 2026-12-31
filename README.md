@@ -1,0 +1,1 @@
+Diffs a SQLite database of audio metadata paths against active git worktrees and prints a plain unified diff with color disabled by default.
